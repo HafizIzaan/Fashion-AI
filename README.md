@@ -2,6 +2,22 @@
 
 Private family-use AI fashion and outfit generation web app.
 
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+For a production build:
+
+```bash
+npm run build
+NODE_ENV=production npm start
+```
+
 ## Goal
 Build a premium, minimalist fashion workspace for:
 - storing clean clothing product images
